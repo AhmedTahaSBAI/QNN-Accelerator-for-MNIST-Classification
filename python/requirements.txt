@@ -1,0 +1,6 @@
+# Tested with Python 3.10
+tensorflow==2.13.0
+tensorflow-model-optimization==0.8.0
+numpy==1.24.3
+ipykernel==7.2.0
+jupyter==1.1.1
